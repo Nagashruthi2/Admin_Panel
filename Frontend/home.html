@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Admin | Product Management</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./home.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <h1>Admin Dashboard</h1>
+            <p>Product Management System & Inventory Control</p>
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="productSearch" placeholder="Search product by name...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="./index.html"><button type="button" class="btn addbtn">+ ADD PRODUCT</button></a>
+        </div>
+
+        <div class="table-container">
+            <table id="productTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Product Details</th>
+                        <th>Price</th>
+                        <th>Ratings</th>
+                        <th>Quantity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="productBody">
+                    <!-- Data injected by JS -->
+                </tbody>
+            </table>
+            
+            <div id="noResults" class="no-results">
+                <i class="fa-solid fa-box-open"></i>
+                <p>No products found matching your search.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./home.js"></script>
+</body>
+</html>

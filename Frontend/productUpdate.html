@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Admin | Update Product</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="./productUpdate.css">
+</head>
+<body>
+
+    <div class="update-card">
+        <header>
+            <h1>Update Product</h1>
+            <p>Modify your inventory details</p>
+        </header>
+
+        <form id="updateForm">
+            <div class="form-group">
+                <label for="pName">Product Name</label>
+                <div class="input-wrapper">
+                    <input type="text" id="pName" placeholder="e.g. Wireless Headphones" required>
+                    <i class="fa-solid fa-box"></i>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pPrice">Product Price</label>
+                <div class="input-wrapper">
+                    <input type="number" id="pPrice" placeholder="0.00" step="0.01" required>
+                    <i class="fa-solid fa-tag"></i>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pRatings">Product Ratings</label>
+                <div class="input-wrapper">
+                    <input type="number" id="pRatings" placeholder="1.0 - 5.0" min="1" max="5" step="0.1" required>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pQuantity">Product Quantity</label>
+                <div class="input-wrapper">
+                    <input type="number" id="pQuantity" placeholder="Stock amount" required>
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+            </div>
+
+            <button type="submit" class="update-btn">
+                <span>Update Inventory</span>
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </button>
+        </form>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="./productUpdate.js"></script>
+</body>
+</html>

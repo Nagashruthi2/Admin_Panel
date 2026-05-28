@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Admin Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <div id="productStatus"></div>
+        <div class="header">
+            <h1>Product Manager</h1>
+            <p>Update your inventory settings</p>
+        </div>
+
+        <form action="" id="admin">
+            <div class="form-group">
+                <label for="name">Product Name</label>
+                <input type="text" id="name" placeholder="Enter product name">
+                <span class="material-symbols-outlined">box_add</span>
+            </div>
+
+            <div class="form-group">
+                <label for="price">Price ($)</label>
+                <input type="number" id="price" placeholder="0.00">
+                <span class="material-symbols-outlined">label</span>
+            </div>
+
+            <div class="form-group">
+                <label for="ratings">Quality Rating</label>
+                <input type="text" id="ratings" placeholder="1-5 Stars">
+                <span class="material-symbols-outlined">star_rate</span>
+            </div>
+            <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" placeholder="e.g. 1 or 2">
+                <span class="material-symbols-outlined">production_quantity_limits</span>
+            </div>
+            <button type="submit" class="btn-submit">
+                <span>+ Add Product Details</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </div>
+</body>
+<script src="./index.js"></script>
+</html>
